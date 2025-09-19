@@ -1,0 +1,11 @@
+bin
+docker
+include
+# k8s
+lib
+# scripts
+*.env
+Makefile
+pyproject.toml
+pyvenv.cfg
+setup.cfg
